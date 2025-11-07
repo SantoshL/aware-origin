@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aware Origin - A Shoonyata Framework Demo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@300;400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+
+<body>
+  <canvas id="canvas"></canvas>
+
+  <div id="onboarding-overlay">
+    <div class="onboarding-step active" id="step-1">
+      <h2>Step 1: The Observer and the Origin</h2>
+      <p>You are the Observer, represented by the eye. Your cursor is your point of focus. The white light is the
+        Origin—pure, undivided awareness where the REAL meaning resides - something you really want to seek. Move your
+        cursor near the real meaning. Notice how the "Meaning Drift" (∆CMH ) value approaches zero, but never reaches
+        it. You can observe the Origin or the real meaning, but you cannot become it.</p>
+      <button>Continue</button>
+    </div>
+    <div class="onboarding-step" id="step-2">
+      <h2>Step 2: Manifesting the Boundary</h2>
+      <p>When you are ready, **click** to create a point. Each subsequent click will add a dimension to the
+        boundary—from a line, to a plane, and finally into a 3D form.</p>
+      <button>Continue</button>
+    </div>
+    <div class="onboarding-step" id="step-3">
+      <h2>Step 3: The Unreachable Origin</h2>
+      <p>You can explore the meaning-space you create, but you can never return to the pure Origin. The act of
+        observation has irrevocably transformed it.</p>
+      <button>Begin the Experience</button>
+    </div>
+  </div>
+
+  <div id="info-display">
+    <div id="delta-container">
+      <span id="delta-label">∆CMH:</span>
+      <span id="delta-value">—</span>
+    </div>
+    <div id="context-text"></div>
+    <button id="reset-view-btn" style="display: none;">Return to Outside View</button>
+  </div>
+
+  <div id="footer">
+    <div id="formula">∂(∂(x)) = 0</div>
+    <div id="explanation">The boundary of a boundary is null. All form arises from this generative emptiness.</div>
+    <!-- ADD THIS LINE FOR THE ACKNOWLEDGEMENT -->
+    <div id="credit">Co-created with Manus</div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
